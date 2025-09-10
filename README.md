@@ -1,33 +1,25 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Proyecto Next.js QR Front
 
-First, run the development server:
+Este proyecto fue creado con Next.js, TypeScript, Tailwind CSS y ESLint. El objetivo es construir un frontend para una página que enviará códigos QR.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Instalación de dependencias
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Las siguientes dependencias serán instaladas según tu requerimiento para el desarrollo del proyecto.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts principales
+- `npm run dev`: Inicia el servidor de desarrollo
+- `npm run build`: Compila la aplicación para producción
+- `npm start`: Inicia la aplicación en modo producción
+- `npm run lint`: Ejecuta el linter
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Estructura
+- El código fuente está en la carpeta `src`.
+- Tailwind CSS está configurado.
+- ESLint está configurado.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Personalización
+Se instalarán las dependencias adicionales solicitadas en el siguiente paso.
 
 ## Deploy on Vercel
 
